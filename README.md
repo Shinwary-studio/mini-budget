@@ -12,5 +12,5 @@ Small Python helpers to track a monthly budget.
 ## Run the tests
 
 ```bash
-python -m unittest discover -s tests -t . -v
+python -m unittest discover -s tests -v
 ```

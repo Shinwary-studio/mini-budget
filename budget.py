@@ -16,7 +16,7 @@ def remaining(budget, expenses):
 
 def is_over_budget(budget, expenses):
     """Return True when expenses exceed the budget."""
-    return total_spent(expenses) >= budget
+    return total_spent(expenses) > budget
 
 
 def largest_expense(expenses):
